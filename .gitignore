@@ -1,0 +1,4 @@
+dist/
+.pages/
+catalog.json.pending
+.DS_Store

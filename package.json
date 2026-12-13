@@ -1,0 +1,11 @@
+{
+  "name": "orbit-fit-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "icon:import": "node scripts/import-icon.mjs",
+    "preview": "python3 -m http.server 8783 --bind 127.0.0.1 --directory dist",
+    "pages:prepare": "bash scripts/prepare-pages.sh"
+  }
+}

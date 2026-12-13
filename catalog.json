@@ -1,0 +1,1213 @@
+[
+  {
+    "id": "01-standing-cable-shoulder-external-rotation",
+    "number": 1,
+    "name": "Standing cable shoulder external rotation",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -10.87,
+      "y": -3.97
+    }
+  },
+  {
+    "id": "02-sleeper-stretch",
+    "number": 2,
+    "name": "Sleeper stretch",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 2.5,
+      "y": -0.7
+    }
+  },
+  {
+    "id": "03-towel-assisted-one-arm-pull-up",
+    "number": 3,
+    "name": "Towel assisted one arm pull up",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 6.72,
+      "y": 3.92
+    }
+  },
+  {
+    "id": "04-landmine-front-raise-front-delt-raise",
+    "number": 4,
+    "name": "Landmine front raise front delt raise",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -1.41,
+      "y": -3.29
+    }
+  },
+  {
+    "id": "05-belt-squat",
+    "number": 5,
+    "name": "Belt squat",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.54,
+      "y": -5.85
+    }
+  },
+  {
+    "id": "06-cable-lateral-raise",
+    "number": 6,
+    "name": "Cable lateral raise",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 6.03,
+      "y": 0.95
+    }
+  },
+  {
+    "id": "07-seated-cable-row",
+    "number": 7,
+    "name": "Seated cable row",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -0.13,
+      "y": 0.41
+    }
+  },
+  {
+    "id": "08-cable-chest-supported-row",
+    "number": 8,
+    "name": "Cable chest supported row",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -6.39,
+      "y": 0.28
+    }
+  },
+  {
+    "id": "09-standing-banded-shoulder-external-rotation",
+    "number": 9,
+    "name": "Standing banded shoulder external rotation",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -0.89,
+      "y": 1.0
+    }
+  },
+  {
+    "id": "10-supine-shoulder-pullover-stretch",
+    "number": 10,
+    "name": "Supine shoulder pullover stretch",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -1.55,
+      "y": -2.67
+    }
+  },
+  {
+    "id": "11-landmine-chest-press",
+    "number": 11,
+    "name": "Landmine chest press",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -6.44,
+      "y": -1.54
+    }
+  },
+  {
+    "id": "12-inverted-row",
+    "number": 12,
+    "name": "Inverted row",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 5.13,
+      "y": -3.19
+    }
+  },
+  {
+    "id": "13-cable-face-pull-arm-care-pull",
+    "number": 13,
+    "name": "Cable face pull arm care pull",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.39,
+      "y": -2.71
+    }
+  },
+  {
+    "id": "14-dumbbell-shoulder-mobility-drill",
+    "number": 14,
+    "name": "Dumbbell shoulder mobility drill",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -1.52,
+      "y": -6.29
+    }
+  },
+  {
+    "id": "15-hanging-knee-raise",
+    "number": 15,
+    "name": "Hanging knee raise",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.45,
+      "y": -2.68
+    }
+  },
+  {
+    "id": "16-standing-shoulder-mobility-drill",
+    "number": 16,
+    "name": "Standing shoulder mobility drill",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 4.55,
+      "y": 1.55
+    }
+  },
+  {
+    "id": "17-bent-over-cable-row",
+    "number": 17,
+    "name": "Bent over cable row",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -1.5,
+      "y": -5.41
+    }
+  },
+  {
+    "id": "18-standing-banded-hip-abduction",
+    "number": 18,
+    "name": "Standing banded hip abduction",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -0.52,
+      "y": -5.58
+    }
+  },
+  {
+    "id": "19-quadruped-banded-hip-extension",
+    "number": 19,
+    "name": "Quadruped banded hip extension",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -2.15,
+      "y": -1.58
+    }
+  },
+  {
+    "id": "20-prone-y-hold",
+    "number": 20,
+    "name": "Prone y hold",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -0.22,
+      "y": -2.65
+    }
+  },
+  {
+    "id": "21-barbell-lat-smash-lat-myofascial-release",
+    "number": 21,
+    "name": "Barbell lat smash lat myofascial release",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -0.77,
+      "y": 1.28
+    }
+  },
+  {
+    "id": "22-banded-rear-delt-and-trap-pull-apart",
+    "number": 22,
+    "name": "Banded rear delt and trap pull apart",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 0.11,
+      "y": 1.48
+    }
+  },
+  {
+    "id": "23-banded-doorway-chest-and-shoulder-stretch",
+    "number": 23,
+    "name": "Banded doorway chest and shoulder stretch",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -2.99,
+      "y": 1.02
+    }
+  },
+  {
+    "id": "24-banded-shoulder-internal-rotation-the-coil",
+    "number": 24,
+    "name": "Banded shoulder internal rotation the coil",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 3.9,
+      "y": 1.43
+    }
+  },
+  {
+    "id": "25-shoulder-capsule-mobility-stretch",
+    "number": 25,
+    "name": "Shoulder capsule mobility stretch",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -3.1,
+      "y": -1.1
+    }
+  },
+  {
+    "id": "27-single-arm-cable-row",
+    "number": 27,
+    "name": "Single arm cable row",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -4.31,
+      "y": -2.34
+    }
+  },
+  {
+    "id": "28-glute-focused-romanian-deadlift",
+    "number": 28,
+    "name": "Glute focused romanian deadlift",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -5.6,
+      "y": 1.98
+    }
+  },
+  {
+    "id": "29-chest-supported-rear-delt-raise",
+    "number": 29,
+    "name": "Chest supported rear delt raise",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -1.39,
+      "y": -0.99
+    }
+  },
+  {
+    "id": "30-banded-wrist-and-forearm-mobility-drill",
+    "number": 30,
+    "name": "Banded wrist and forearm mobility drill",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -3.0,
+      "y": 4.68
+    }
+  },
+  {
+    "id": "31-box-step-up",
+    "number": 31,
+    "name": "Box step up",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -1.32,
+      "y": -3.33
+    }
+  },
+  {
+    "id": "32-pelican-press",
+    "number": 32,
+    "name": "Pelican press",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -4.85,
+      "y": -2.87
+    }
+  },
+  {
+    "id": "33-partner-assisted-shoulder-mobility-drill",
+    "number": 33,
+    "name": "Partner assisted shoulder mobility drill",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -0.82,
+      "y": 2.15
+    }
+  },
+  {
+    "id": "36-partner-assisted-bench-press-or-chest-stretch",
+    "number": 36,
+    "name": "Partner assisted bench press or chest stretch",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -0.73,
+      "y": -2.99
+    }
+  },
+  {
+    "id": "37-bulgarian-split-squat",
+    "number": 37,
+    "name": "Bulgarian split squat",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -5.06,
+      "y": -1.21
+    }
+  },
+  {
+    "id": "39-prone-shoulder-mobility-raise",
+    "number": 39,
+    "name": "Prone shoulder mobility raise",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -6.13,
+      "y": 2.5
+    }
+  },
+  {
+    "id": "40-single-arm-dumbbell-row",
+    "number": 40,
+    "name": "Single arm dumbbell row",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 1.62,
+      "y": 2.03
+    }
+  },
+  {
+    "id": "41-kettlebell-romanian-deadlift",
+    "number": 41,
+    "name": "Barbell Romanian deadlift",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 1.94,
+      "y": -2.8
+    }
+  },
+  {
+    "id": "42-overhead-triceps-extension",
+    "number": 42,
+    "name": "Overhead triceps extension",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -0.37,
+      "y": -4.88
+    }
+  },
+  {
+    "id": "43-lower-ab-knee-tuck",
+    "number": 43,
+    "name": "Lower ab knee tuck",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -3.23,
+      "y": 1.2
+    }
+  },
+  {
+    "id": "45-supine-leg-raise",
+    "number": 45,
+    "name": "Supine leg raise",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.78,
+      "y": -9.99
+    }
+  },
+  {
+    "id": "46-half-kneeling-landmine-overhead-press",
+    "number": 46,
+    "name": "Half kneeling landmine overhead press",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -7.31,
+      "y": -2.13
+    }
+  },
+  {
+    "id": "47-banded-bully-lift-on-bench",
+    "number": 47,
+    "name": "Banded bully lift on bench",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -5.53,
+      "y": 0.43
+    }
+  },
+  {
+    "id": "48-banded-shoulder-internal-rotation-at-90-abduction",
+    "number": 48,
+    "name": "Banded shoulder internal rotation at 90 abduction",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 0.85,
+      "y": -5.13
+    }
+  },
+  {
+    "id": "49-side-lying-kettlebell-corkscrew",
+    "number": 49,
+    "name": "Side lying kettlebell corkscrew",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -4.57,
+      "y": -9.56
+    }
+  },
+  {
+    "id": "50-half-kneeling-overhead-press",
+    "number": 50,
+    "name": "Half kneeling overhead press",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -2.24,
+      "y": -5.91
+    }
+  },
+  {
+    "id": "51-barbell-squat",
+    "number": 51,
+    "name": "Barbell squat",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -0.45,
+      "y": 3.76
+    }
+  },
+  {
+    "id": "52-leg-press",
+    "number": 52,
+    "name": "Leg press",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -0.5,
+      "y": -0.92
+    }
+  },
+  {
+    "id": "53-banded-shoulder-extension-stretch",
+    "number": 53,
+    "name": "Banded shoulder extension stretch",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -0.11,
+      "y": 4.03
+    }
+  },
+  {
+    "id": "54-towel-assisted-shoulder-internal-external-rotation",
+    "number": 54,
+    "name": "Towel assisted shoulder internal external rotation",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 0.33,
+      "y": 3.39
+    }
+  },
+  {
+    "id": "55-dumbbell-bench-press",
+    "number": 55,
+    "name": "Dumbbell bench press",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.5,
+      "y": 0.18
+    }
+  },
+  {
+    "id": "56-kneeling-band-assisted-lat-stretch",
+    "number": 56,
+    "name": "Kneeling band assisted lat stretch",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -5.79,
+      "y": -4.84
+    }
+  },
+  {
+    "id": "57-supine-banded-shoulder-external-rotation",
+    "number": 57,
+    "name": "Supine banded shoulder external rotation",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -5.8,
+      "y": -6.79
+    }
+  },
+  {
+    "id": "58-supine-shoulder-mobility-stretch",
+    "number": 58,
+    "name": "Supine shoulder mobility stretch",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 1.13,
+      "y": -2.23
+    }
+  },
+  {
+    "id": "59-seated-thoracic-extension-over-chair",
+    "number": 59,
+    "name": "Seated thoracic extension over chair",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.96,
+      "y": -0.98
+    }
+  },
+  {
+    "id": "60-child-s-pose-shoulder-stretch",
+    "number": 60,
+    "name": "Child’s pose shoulder stretch",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 7.22,
+      "y": -1.21
+    }
+  },
+  {
+    "id": "61-quad-focused-split-squat",
+    "number": 61,
+    "name": "Quad focused split squat",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -1.32,
+      "y": -4.9
+    }
+  },
+  {
+    "id": "63-barbell-overhead-positioning-drill",
+    "number": 63,
+    "name": "Barbell overhead positioning drill",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 0.1,
+      "y": 3.99
+    }
+  },
+  {
+    "id": "64-banded-shoulder-mobility-pull-apart",
+    "number": 64,
+    "name": "Banded shoulder mobility pull apart",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -4.57,
+      "y": 3.74
+    }
+  },
+  {
+    "id": "foam-roller",
+    "number": 65,
+    "name": "Foam roller",
+    "group": "equipment",
+    "tracking": "timed",
+    "offset": {
+      "x": -1.21,
+      "y": 1.15
+    }
+  },
+  {
+    "id": "massage-ball",
+    "number": 66,
+    "name": "Massage ball",
+    "group": "equipment",
+    "tracking": "timed",
+    "offset": {
+      "x": 0,
+      "y": 0.03
+    }
+  },
+  {
+    "id": "dumbbell",
+    "number": 67,
+    "name": "Dumbbell",
+    "group": "equipment",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.27,
+      "y": -0.31
+    }
+  },
+  {
+    "id": "resistance-band",
+    "number": 68,
+    "name": "Resistance band",
+    "group": "equipment",
+    "tracking": "strength",
+    "offset": {
+      "x": -2.22,
+      "y": -2.43
+    }
+  },
+  {
+    "id": "kettlebell",
+    "number": 69,
+    "name": "Kettlebell",
+    "group": "equipment",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.17,
+      "y": -3.21
+    }
+  },
+  {
+    "id": "barbell",
+    "number": 70,
+    "name": "Barbell",
+    "group": "equipment",
+    "tracking": "strength",
+    "offset": {
+      "x": -0.13,
+      "y": -0.05
+    }
+  },
+  {
+    "id": "exercise-mat",
+    "number": 71,
+    "name": "Exercise mat",
+    "group": "equipment",
+    "tracking": "timed",
+    "offset": {
+      "x": 0.29,
+      "y": -3.92
+    }
+  },
+  {
+    "id": "jump-rope",
+    "number": 72,
+    "name": "Jump rope",
+    "group": "equipment",
+    "tracking": "timed",
+    "offset": {
+      "x": 0.07,
+      "y": -4.31
+    }
+  },
+  {
+    "id": "barbell-z-press",
+    "number": 73,
+    "name": "Barbell Z press",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.61,
+      "y": 0.13
+    }
+  },
+  {
+    "id": "forearm-plank",
+    "number": 74,
+    "name": "Forearm plank",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -4.4,
+      "y": -0.78
+    }
+  },
+  {
+    "id": "banded-front-rack-hold",
+    "number": 75,
+    "name": "Banded front rack hold",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 3.17,
+      "y": -0.98
+    }
+  },
+  {
+    "id": "parallette-l-sit",
+    "number": 76,
+    "name": "Parallette L-sit",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 7.77,
+      "y": -4.02
+    }
+  },
+  {
+    "id": "parallel-bar-pike-hold",
+    "number": 77,
+    "name": "Parallel bar pike hold",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 1.82,
+      "y": -4.82
+    }
+  },
+  {
+    "id": "seated-banded-overhead-reach",
+    "number": 78,
+    "name": "Seated banded overhead reach",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 6.65,
+      "y": -2.03
+    }
+  },
+  {
+    "id": "bench-supported-upper-back-stretch",
+    "number": 79,
+    "name": "Bench-supported upper back stretch",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -6.35,
+      "y": -3.93
+    }
+  },
+  {
+    "id": "foam-roller-dead-bug",
+    "number": 80,
+    "name": "Foam roller dead bug",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -3.71,
+      "y": -2.47
+    }
+  },
+  {
+    "id": "bench-supported-shoulder-rotation",
+    "number": 81,
+    "name": "Bench-supported shoulder rotation",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.08,
+      "y": 0.86
+    }
+  },
+  {
+    "id": "supinated-ice-cream-maker",
+    "number": 82,
+    "name": "Supinated ice cream maker",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.25,
+      "y": 1.99
+    }
+  },
+  {
+    "id": "banded-diagonal-shoulder-raise",
+    "number": 83,
+    "name": "Banded diagonal shoulder raise",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 0.92,
+      "y": 1.64
+    }
+  },
+  {
+    "id": "prone-bench-w-raise",
+    "number": 84,
+    "name": "Prone bench W raise",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": -0.43,
+      "y": 5.22
+    }
+  },
+  {
+    "id": "false-grip-pull-up",
+    "number": 85,
+    "name": "False grip pull-up",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 1.25,
+      "y": 3.55
+    }
+  },
+  {
+    "id": "ball-supported-band-external-rotation",
+    "number": 86,
+    "name": "Ball-supported band external rotation",
+    "group": "exercises",
+    "tracking": "strength",
+    "offset": {
+      "x": 7.5,
+      "y": -3.02
+    }
+  },
+  {
+    "id": "supine-banded-shoulder-hold",
+    "number": 87,
+    "name": "Supine banded shoulder hold",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 2.34,
+      "y": -5.21
+    }
+  },
+  {
+    "id": "tuck-front-lever-on-rings",
+    "number": 88,
+    "name": "Tuck front lever on rings",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 2.32,
+      "y": -9.85
+    }
+  },
+  {
+    "id": "arms",
+    "number": 89,
+    "name": "Arms",
+    "group": "muscles",
+    "tracking": null,
+    "offset": {
+      "x": -0.06,
+      "y": -3.95
+    }
+  },
+  {
+    "id": "back",
+    "number": 90,
+    "name": "Back",
+    "group": "muscles",
+    "tracking": null,
+    "offset": {
+      "x": 0.08,
+      "y": 1.92
+    }
+  },
+  {
+    "id": "quads",
+    "number": 91,
+    "name": "Quads",
+    "group": "muscles",
+    "tracking": null,
+    "offset": {
+      "x": -0.57,
+      "y": 3.84
+    }
+  },
+  {
+    "id": "forearms",
+    "number": 92,
+    "name": "Forearms",
+    "group": "muscles",
+    "tracking": null,
+    "offset": {
+      "x": 2.73,
+      "y": 1.3
+    }
+  },
+  {
+    "id": "core-abs",
+    "number": 93,
+    "name": "Core / abs",
+    "group": "muscles",
+    "tracking": null,
+    "offset": {
+      "x": 0.29,
+      "y": 3.8
+    }
+  },
+  {
+    "id": "hamstrings",
+    "number": 94,
+    "name": "Hamstrings",
+    "group": "muscles",
+    "tracking": null,
+    "offset": {
+      "x": 0.29,
+      "y": 4.7
+    }
+  },
+  {
+    "id": "shoulders",
+    "number": 95,
+    "name": "Shoulders",
+    "group": "muscles",
+    "tracking": null,
+    "offset": {
+      "x": 2.99,
+      "y": -2.23
+    }
+  },
+  {
+    "id": "frog-pose",
+    "number": 96,
+    "name": "Frog pose",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -2.12,
+      "y": -5.45
+    }
+  },
+  {
+    "id": "pigeon-pose",
+    "number": 97,
+    "name": "Pigeon pose",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": -4.36,
+      "y": -7
+    }
+  },
+  {
+    "id": "downward-facing-dog",
+    "number": 98,
+    "name": "Downward-facing dog",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 4.47,
+      "y": 0.46
+    }
+  },
+  {
+    "id": "butterfly-pose",
+    "number": 99,
+    "name": "Butterfly pose",
+    "group": "exercises",
+    "tracking": "timed",
+    "offset": {
+      "x": 0.07,
+      "y": -8.32
+    }
+  },
+  {
+    "id": "pull-up-bar",
+    "number": 100,
+    "name": "Pull-up bar",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": 6.41,
+      "y": 2.81
+    }
+  },
+  {
+    "id": "dip-bars",
+    "number": 101,
+    "name": "Dip bars",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": 0.74,
+      "y": 1.88
+    }
+  },
+  {
+    "id": "weight-bench",
+    "number": 102,
+    "name": "Weight bench",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": 1.34,
+      "y": 4.1
+    }
+  },
+  {
+    "id": "stairs",
+    "number": 103,
+    "name": "Stairs",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": -3.83,
+      "y": 0.63
+    }
+  },
+  {
+    "id": "couch",
+    "number": 104,
+    "name": "Couch",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": 1.1,
+      "y": 1.89
+    }
+  },
+  {
+    "id": "stall-bars",
+    "number": 105,
+    "name": "Stall bars",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": 0.42,
+      "y": 0.64
+    }
+  },
+  {
+    "id": "gymnastic-rings",
+    "number": 106,
+    "name": "Gymnastic rings",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": 0.35,
+      "y": -3.82
+    }
+  },
+  {
+    "id": "pull-up-hangboard",
+    "number": 107,
+    "name": "Pull-up hangboard",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": -0.86,
+      "y": -0.47
+    }
+  },
+  {
+    "id": "yoga-block",
+    "number": 108,
+    "name": "Yoga block",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": 0.69,
+      "y": 1.84
+    }
+  },
+  {
+    "id": "slant-board",
+    "number": 109,
+    "name": "Slant board",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": -4.51,
+      "y": -1.27
+    }
+  },
+  {
+    "id": "wall",
+    "number": 110,
+    "name": "Wall",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": 0.27,
+      "y": -0.06
+    }
+  },
+  {
+    "id": "doorway",
+    "number": 111,
+    "name": "Doorway",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": -3.67,
+      "y": 0.97
+    }
+  },
+  {
+    "id": "towel",
+    "number": 112,
+    "name": "Towel",
+    "group": "equipment",
+    "tracking": null,
+    "offset": {
+      "x": -0.25,
+      "y": 0.84
+    }
+  },
+  {
+    "id": "glutes",
+    "number": 113,
+    "name": "Glutes",
+    "group": "muscles",
+    "tracking": null,
+    "offset": {
+      "x": 0.18,
+      "y": -1.16
+    }
+  },
+  {
+    "id": "chest-pecs",
+    "number": 114,
+    "name": "Chest / pecs",
+    "group": "muscles",
+    "tracking": null,
+    "offset": {
+      "x": 0,
+      "y": 0.56
+    }
+  },
+  {
+    "id": "legs",
+    "name": "Legs",
+    "number": 115,
+    "group": "muscles",
+    "tracking": null,
+    "offset": {
+      "x": -0.64,
+      "y": 5.17
+    },
+    "retired": true
+  },
+  {
+    "id": "calves",
+    "number": 116,
+    "name": "Calves",
+    "group": "muscles",
+    "tracking": null,
+    "offset": {
+      "x": 0.15,
+      "y": 2.95
+    }
+  }
+]
