@@ -1,0 +1,14 @@
+@font-face{font-family:Archivo;src:url(media/archivo-latin-wdth.woff2);font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;font:16px/1.5 Archivo,system-ui,sans-serif;background:#19161e;color:#fff4e5;--line:#ffffff28}
+*{box-sizing:border-box}body{margin:0 auto;width:min(100% - 40px,1100px)}a{color:inherit;text-decoration:none}
+header{height:80px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:.92rem;font-weight:650}
+.brand{display:block;width:135px}.hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:3rem;padding:clamp(36px,6vw,84px) 0}
+h1{font-size:clamp(3.2rem,7vw,6.6rem);line-height:.98;letter-spacing:-.06em;margin:0}h1 span{color:#ff996d}
+.hero p{font-size:1.2rem;color:#d6c6ce;max-width:31em;margin:1.5rem 0 2rem}.cta{display:inline-flex;align-items:center;gap:1.4rem;padding:.85rem 1.25rem;border-radius:99px;background:#ffe4ce;color:#302127;font-weight:700}
+.screen{padding:22px;border-radius:32px;background:linear-gradient(145deg,#583754,#352852 48%,#69483f);display:grid;place-items:center}
+.screen img{display:block;width:min(100%,274px);height:auto;border-radius:20px;box-shadow:0 12px 30px #120c1d69}
+.library{padding:40px 0}.library h1{font-size:clamp(2.7rem,6vw,4.6rem)}.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+input,select{font:inherit;background:#302a37;color:inherit;border:1px solid #736476;border-radius:10px;padding:.65rem .9rem}input{width:min(100%,320px)}
+[role=status]{color:#ccbdca}ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,44%),1fr));gap:10px}
+li a{display:grid;grid-template-rows:auto 84px auto;height:100%;justify-items:center;align-content:start;gap:8px;text-align:center;padding:12px;background:#312a39;border-radius:16px;font-weight:650}li a:hover{background:#443749}li small{justify-self:start;color:#c5b2c8}li img{width:84px;height:84px;object-fit:contain}
+@media(max-width:680px){.hero{grid-template-columns:1fr;gap:32px}.hero p{font-size:1.05rem}.screen img{width:min(78%,260px)}header{height:66px}}
